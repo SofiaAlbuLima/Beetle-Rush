@@ -1,0 +1,12 @@
+# Build files
+build/
+*.o
+*.out
+*.exe
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.log
+*~
