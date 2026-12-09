@@ -117,6 +117,6 @@ Beetle-Rush/
 
 ## Contexto acadêmico
 
-Projeto desenvolvido para a disciplina SSC0140 — Sistemas Operacionais I, do Instituto de Ciências Matemáticas e de Computação (ICMC), Universidade de São Paulo (USP), feito por Lorena Moreira Borges  e Sofia Albuquerque Lima. O objetivo é demonstrar o uso de threads e semáforos em um jogo, como especificado no trabalho prático.
+Projeto desenvolvido para a disciplina SSC0140 — Sistemas Operacionais I, do Instituto de Ciências Matemáticas e de Computação (ICMC), Universidade de São Paulo (USP), feito por Lorena Moreira Borges e Sofia Albuquerque Lima. O objetivo é demonstrar o uso de threads e semáforos em um jogo, como especificado no trabalho prático.
 
 Este projeto é independente e não possui vínculo com a Volkswagen.
