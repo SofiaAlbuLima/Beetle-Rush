@@ -4,17 +4,21 @@
 
 Beetle Rush é um jogo de gerenciamento em que o jogador precisa estacionar New Beetles nas vagas corretas, administrar o tempo de paciência dos motoristas e liberar espaço para os próximos veículos.
 
+O manual completo do jogo está em [`docs/MANUAL.md`](docs/MANUAL.md).
+
 ## Como funciona o jogo
 
 - O estacionamento possui oito vagas, distribuídas em duas linhas.
-- Cada vaga aceita somente o tipo de veículo indicado: comum, táxi, elétrico ou PCD.
+- Cada vaga é destinada a um tipo de veículo: comum, táxi, elétrico ou PCD.
 - O jogador começa com três vidas.
 - A tela mostra o veículo atual e o próximo veículo.
 - O jogador pode trocar o veículo atual pelo próximo uma vez por turno. A troca não descarta nenhum veículo: os dois apenas mudam de posição.
 - O veículo atual possui um tempo de paciência. Se esse tempo acabar antes de ele ser estacionado, o jogador perde uma vida e o próximo veículo passa a ser o atual.
-- Um veículo estacionado ocupa a vaga durante um período. Quando esse período termina, uma thread libera a vaga automaticamente.
-- Cada estacionamento correto vale 10 pontos. Cada saída concluída vale mais 5 pontos.
-- A partida termina quando as três vidas são perdidas.
+- O jogador pode estacionar o veículo em qualquer vaga livre. Se o tipo da vaga for diferente do tipo do veículo, o jogador perde uma vida, mas o veículo ocupa a vaga mesmo assim.
+- Um veículo estacionado ocupa a vaga durante um período aleatório entre 8 e 15 segundos. Quando esse período termina, uma thread libera a vaga automaticamente.
+- Cada estacionamento correto vale 10 pontos, mais um bônus igual aos segundos de paciência que restavam ao veículo. Estacionar em vaga errada não gera pontos.
+- Cada saída concluída vale mais 5 pontos, inclusive a de um veículo estacionado em vaga errada.
+- A partida termina quando as três vidas são perdidas, seja por falta de paciência, seja por estacionamentos em vagas erradas.
 
 ## Dificuldades
 
@@ -33,7 +37,7 @@ O tempo inicial de paciência também varia conforme a dificuldade: 25 segundos 
 | Tecla | Ação |
 |---|---|
 | Setas | Movimentar a seleção pelas vagas |
-| Enter | Tentar estacionar o veículo atual |
+| Enter | Estacionar o veículo atual na vaga selecionada |
 | T | Trocar o veículo atual pelo próximo (uma vez por turno) |
 
 ## Tecnologias utilizadas
@@ -94,6 +98,8 @@ make clean
 
 ```text
 Beetle-Rush/
+├── docs/
+│   └── MANUAL.md
 ├── include/
 │   ├── estacionamento.hpp
 │   ├── interface.hpp
@@ -111,6 +117,6 @@ Beetle-Rush/
 
 ## Contexto acadêmico
 
-Projeto desenvolvido para a disciplina SSC0140 — Sistemas Operacionais I, do Instituto de Ciências Matemáticas e de Computação (ICMC), Universidade de São Paulo (USP). O objetivo é demonstrar o uso de threads e semáforos em um jogo.
+Projeto desenvolvido para a disciplina SSC0140 — Sistemas Operacionais I, do Instituto de Ciências Matemáticas e de Computação (ICMC), Universidade de São Paulo (USP), feito por Lorena Moreira Borges  e Sofia Albuquerque Lima. O objetivo é demonstrar o uso de threads e semáforos em um jogo, como especificado no trabalho prático.
 
 Este projeto é independente e não possui vínculo com a Volkswagen.
